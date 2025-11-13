@@ -1,0 +1,11 @@
+order_id,customer_id,customer_name,total
+ORD001,C001,Alice Johnson,150.00
+ORD002,C002,Bob Smith,250.50
+ORD003,C001,Alice Johnson,75.25
+ORD004,C003,Carol White,320.00
+ORD005,C002,Bob Smith,180.75
+ORD006,C004,David Brown,95.00
+ORD007,C001,Alice Johnson,200.00
+ORD008,C003,Carol White,450.25
+ORD009,C005,Eve Davis,125.50
+ORD010,C002,Bob Smith,300.00
